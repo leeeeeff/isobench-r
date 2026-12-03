@@ -1,0 +1,59 @@
+schema_version: "1.0"
+models:
+  - model_id: DIFFUSE
+    category: isoform_specific
+    implementation: official_project_code
+    native_status: available
+    common_core_status: adapter_required
+    command: null
+  - model_id: IsoResolve
+    category: isoform_specific
+    implementation: official_public_code
+    source_commit: 397298e5e84099e14c070d4a5ed718551197b3f8
+    native_status: reproduced
+    common_core_status: adapter_required
+    command: null
+  - model_id: CrossIsoFun
+    category: isoform_specific
+    implementation: official_public_code
+    source_commit: 32c31b6aa12e2b45f82f0f785902b5fcce0387ad
+    native_status: stage1_smoke_passed_full_320_epoch_run_pending
+    common_core_status: adapter_required
+    command: null
+  - model_id: PRISM
+    category: isoform_specific
+    implementation: project_code
+    native_status: available
+    common_core_status: available
+    command: "python hMuscle/model/benchmark_diffuse_dataset2.py --phase AB"
+  - model_id: DeepGOPlus
+    category: general_function
+    implementation: external_run
+    native_status: available
+    common_core_status: predictions_available
+    command: null
+  - model_id: DeepFRI
+    category: general_function
+    implementation: external_run
+    native_status: available
+    common_core_status: predictions_available
+    command: null
+  - model_id: BLAST-GOA
+    category: sequence_baseline
+    implementation: project_adapter
+    native_status: available
+    common_core_status: predictions_available
+    command: null
+  - model_id: ESM2-kNN
+    category: sequence_baseline
+    implementation: project_code
+    native_status: available
+    common_core_status: predictions_available
+    command: null
+  - model_id: isopretEM-python
+    category: exploratory
+    implementation: unofficial_reimplementation
+    native_status: unofficial
+    common_core_status: exploratory_only
+    primary_evidence: false
+    command: null

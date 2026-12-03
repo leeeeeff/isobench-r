@@ -1,0 +1,36 @@
+schema_version: "1.0"
+holdout_level: gene
+family_heldout: false
+endpoints:
+  - assay: M1H
+    endpoint: transactivation_delta
+    eligible_column: eligible_m1h_direction
+    observed_delta_column: m1h_delta
+    models:
+      - model_id: PRISM-M1H-semantic
+        score_delta_column: head_m1h_semantic_delta
+        baseline: false
+      - model_id: PRISM-activator
+        score_delta_column: head_activator_delta
+        baseline: false
+      - model_id: length-delta
+        derived_score: alternative_length_minus_reference_length
+        baseline: true
+  - assay: eY1H
+    endpoint: dna_binding_capacity_delta
+    eligible_column: eligible_pdi_direction
+    observed_delta_column: pdi_fraction_delta
+    models:
+      - model_id: PRISM-GO-0000978
+        score_delta_column: head_GO_0000978_delta
+        baseline: false
+      - model_id: PRISM-GO-0003677
+        score_delta_column: head_GO_0003677_delta
+        baseline: false
+      - model_id: PRISM-GO-0003700
+        score_delta_column: head_GO_0003700_delta
+        baseline: false
+      - model_id: length-delta
+        derived_score: alternative_length_minus_reference_length
+        baseline: true
+
